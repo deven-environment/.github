@@ -1,17 +1,19 @@
-# Bem-vindo(a) à Deven.
+# Bem-vindo(a) à Deven
 
-Somos uma empresa de tecnologia dedicada à inovação em Automações; Mobile Apps e Web Development.
+**Fábrica de Software & Estúdio de Games** — unimos tecnologia e criatividade para transformar ideias em sistemas intuitivos, automações, aplicativos mobile e jogos interativos.
 
-## Nossos Departamentos de Desenvolvimento
+## Nossos Departamentos
 
-| **deven.games** | Repositórios para desenvolvimento de jogos, protótipos e ferramentas de game design. |
-
-| **deven.system** | Repositórios para sistemas internos, APIs, websites e soluções B2B/B2C. |
+| Departamento | Foco |
+| :--- | :--- |
+| **Deven System** (`deven-systems`) | Sistemas web e de gestão, APIs, sites, aplicativos mobile, automações/chatbots e produtos próprios (como **MaticScale** e **RentizyBr**). |
+| **Deven Games** (`deven-games`) | Jogos interativos (Web & Mobile), jogos educativos, protótipos, gamificação e ferramentas de game design. |
 
 ## Boas Práticas e Colaboração
 
 * Sempre utilize a estratégia de **Pull Request (PR)**.
-* O branch principal (`main`) é sempre protegido e exige revisão de código.
+* Mantenha a branch principal (`main`) estável com revisão de código antes do merge.
 
 ---
-*Para informações de contato, visite nosso website. (https://www.deven.com.br)*
+
+**Site:** [deven.com.br](https://deven.com.br) · **Instagram:** [@deven.br](https://www.instagram.com/deven.br/) · **Contato:** [deven.environment@gmail.com](mailto:deven.environment@gmail.com)
